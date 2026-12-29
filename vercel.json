@@ -1,0 +1,7 @@
+{
+  "trailingSlash": false,
+  "rewrites": [
+    {"source":"/:page(about|services|pricing|contact|blog|privacy|terms|work-policy)","destination":"/index.html"},
+    {"source":"/blog/:slug(guia-completa-ciberseguridad-empresas|ransomware-como-evitar-secuestro-digital|pentesting-hacking-etico-auditorias-seguridad|fraude-bancario-online-proteccion-digital|seguridad-nube-mejores-practicas-cloud|firewall-waf-primera-linea-defensa-digital|formacion-ciberseguridad-capacitar-equipo-amenazas|backup-recuperacion-desastres-proteccion-datos|analisis-forense-digital-investigacion-ciberataques)","destination":"/index.html"}
+  ]
+}
